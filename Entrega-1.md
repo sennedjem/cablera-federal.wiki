@@ -23,4 +23,4 @@ Un usuario puede agregar tags a los posts
 
 
 
-
+![Diagrama casos de uso](https://github.com/sennedjem/cablera-federal/blob/master/casos%20de%20uso.png)
