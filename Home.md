@@ -14,4 +14,4 @@
 * Instalar cliente de Angular
 * Descargar el proyecto frontend: https://github.com/sennedjem/cablera-federal-frontend
 * Hacer un npm install en la ruta del proyecto frotend
-* Para correr el servidor hay que lanzar el siguiente comando en ruta de frontend: `npm start
+* Para correr el servidor hay que lanzar el siguiente comando en ruta de frontend: `npm serve`
