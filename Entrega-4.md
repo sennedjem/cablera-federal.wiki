@@ -20,8 +20,8 @@ Un usuario puede filtrar los posteos por 4 criterios diferentes:
 
 ### Diagrama Casos de uso
  
-![Diagrama casos de uso](https://github.com/sennedjem/cablera-federal/blob/master/Casos%20de%20uso-Entrega%202.png)
+![Diagrama casos de uso](https://github.com/sennedjem/cablera-federal/blob/master/Entrega%204%20cablera%20federal%20diagrama%20de%20casos%20de%20uso.png)
 
 ### Diagrama Entidad Relacion
  
-![](https://github.com/sennedjem/cablera-federal/blob/master/Diagrama%20de%20clases-Entrega%202.png)
+![](https://github.com/sennedjem/cablera-federal/blob/master/Diagrama%20clases%20entrega%204.png)
